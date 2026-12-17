@@ -1,1 +1,1 @@
-These are my favorite song.
+These are my favorite songs.
